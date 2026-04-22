@@ -40,3 +40,53 @@ TRAGIC/
 ├── 02_run_evaluation.py
 ├── DataQA/                    # Raw datasets
 └── tokens_graphs/             # Output directory for serialized graphs and embeddings
+```
+
+## ⚙️ Installation
+
+1. Clone the repository
+```bash
+git clone [https://github.com/your-username/TRAGIC.git](https://github.com/FedericaParlapiano/patatRAG.git)
+cd TRAGIC
+```
+
+2. Create a virtual environment (optional but recommended):
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+
+3. Install dependencies and the package in editable mode:
+```bash
+pip install -r requirements.txt
+pip install -e .
+```
+
+# 🤓 Usage
+The pipeline is split into two main steps: building the knowledge graph and running the retrieval evaluation:
+
+1. Build the Token Graph
+Construct the graph from your corpus and precompute the document embeddings.
+```bash
+python 01_build_graph.py \
+    --dataset 2wikimultihopqa \
+    --chunk_size 6 \
+    --overlap 2
+```
+
+2. Run Evaluation
+python 02_run_evaluation.py \
+    --datasets 2wikimultihopqa \
+    --tau_values 0.8 \
+    --max_samples 1000 \
+    --num_workers 8
+
+# Citation
+If you use this code in your research, please cite our paper:
+@article{tragic2024,
+  title={TRAGIC: Token-based Retrieval-Augmented Generation via Interconnected Chunks},
+  author={Gianluca Bonifazi, Christopher Buratta, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
+  journal={Under Review},
+  year={2026}
+}
+
