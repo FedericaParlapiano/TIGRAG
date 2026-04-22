@@ -81,7 +81,7 @@ python 02_run_evaluation.py \
     --max_samples 1000 \
     --num_workers 8
 
-# Citation
+# 📚 Citation
 If you use this code in your research, please cite our paper:
 ```bib
 @article{tragic2024,
