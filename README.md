@@ -17,15 +17,15 @@
   - [2. Run Evaluation](#2-run-evaluation)
 - [Citation](#-citation)
 
-## 📝 Description
+## Description
 **TRAGIC** is an advanced Graph-based Retrieval-Augmented Generation pipeline. Instead of relying solely on standard vector similarity, TRAGIC constructs a rich network of interconnected tokens and chunks, leveraging **Personalized PageRank (PPR)** and **BM25** to perform highly accurate, multi-hop document retrieval.
 
-## ✨ Main Features
+## Main Features
 * **Graph-Based Multi-Hop Retrieval:** connects entities across different documents to answer complex, multi-hop queries.
 * **Hybrid Scoring System:** combines exact keyword matching (BM25) with semantic graph traversal (PPR).
 * **Highly Optimized:** Features vectorized matrix operations, dynamic chunk pruning, and multiprocessing support to evaluate large datasets efficiently.
 
-## 📂 Project Structure
+## Project Structure
 ```text
 TRAGIC/
 ├── tokenrag/                  # Core package
@@ -42,7 +42,7 @@ TRAGIC/
 └── tokens_graphs/             # Output directory for serialized graphs and embeddings
 ```
 
-## ⚙️ Installation
+## Installation
 
 1. Clone the repository
 ```bash
@@ -62,7 +62,7 @@ pip install -r requirements.txt
 pip install -e .
 ```
 
-# 🤓 Usage
+# Usage
 The pipeline is split into two main steps: building the knowledge graph and running the retrieval evaluation:
 
 1. Build the Token Graph
@@ -81,7 +81,7 @@ python 02_run_evaluation.py \
     --max_samples 1000 \
     --num_workers 8
 
-# 📚 Citation
+# Citation
 If you use this code in your research, please cite our paper:
 ```bib
 @article{tragic2024,
