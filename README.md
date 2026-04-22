@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Status](https://img.shields.io/badge/status-Under_Review-orange.svg)
 
-## 📖 Table of Contents
+## Table of Contents
 - [Description](#-description)
 - [Main Features](#-main-features)
 - [Project Structure](#-project-structure)
