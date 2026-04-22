@@ -83,10 +83,11 @@ python 02_run_evaluation.py \
 
 # Citation
 If you use this code in your research, please cite our paper:
+```bib
 @article{tragic2024,
   title={TRAGIC: Token-based Retrieval-Augmented Generation via Interconnected Chunks},
   author={Gianluca Bonifazi, Christopher Buratta, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
   journal={Under Review},
   year={2026}
 }
-
+```
