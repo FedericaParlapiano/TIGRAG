@@ -1,6 +1,6 @@
 # 🐯 TIGRAG: Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs
 
-![TIIGRAG](./images/TIGRAG_gemini.png | width=100)
+<img src="./images/TIGRAG_gemini.png" data-canonical-src="./images/TIGRAG_gemini.png" width="600" height="600" />
 
 > **Official repository for the paper:** *Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs* (Under Review).
 
