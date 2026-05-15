@@ -1,5 +1,7 @@
 # 🐯 TIGRAG: Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs
 
+![TIIGRAG](./images/TIGRAG_gemini.png)
+
 > **Official repository for the paper:** *Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs* (Under Review).
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
