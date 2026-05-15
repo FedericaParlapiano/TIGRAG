@@ -90,7 +90,7 @@ If you use this code in your research, please cite our paper:
 ```bib
 @article{TIGRAG2024,
   title={TIGRAG: Token-based Retrieval-Augmented Generation via Interconnected Chunks},
-  author={Gianluca Bonifazi, Christopher Buratta, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
+  author={Gianluca Bonifazi, Christopher Buratti, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
   journal={Under Review},
   year={2026}
 }
