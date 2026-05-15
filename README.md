@@ -1,6 +1,6 @@
-# 😭 TRAGIC: Token-based Retrieval-Augmented Generation via Interconnected Chunks
+# 🐯 TIGRAG: Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs
 
-> **Official repository for the paper:** *TRAGIC: Token-based Retrieval-Augmented Generation via Interconnected Chunks* (Under Review).
+> **Official repository for the paper:** *Efficient Retrieval-Augmented Generation via Token Co-occurrence Graphs* (Under Review).
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)
@@ -18,7 +18,7 @@
 - [Citation](#-citation)
 
 ## Description
-**TRAGIC** is an advanced Graph-based Retrieval-Augmented Generation pipeline. Instead of relying solely on standard vector similarity, TRAGIC constructs a rich network of interconnected tokens and chunks, leveraging **Personalized PageRank (PPR)** and **BM25** to perform highly accurate, multi-hop document retrieval.
+**TIGRAG** is an advanced Graph-based Retrieval-Augmented Generation pipeline. Instead of relying solely on standard vector similarity, TIGRAG constructs a rich network of interconnected tokens and chunks, leveraging **Personalized PageRank (PPR)** and **BM25** to perform highly accurate, multi-hop document retrieval.
 
 ## Main Features
 * **Graph-Based Multi-Hop Retrieval:** connects entities across different documents to answer complex, multi-hop queries.
@@ -27,7 +27,7 @@
 
 ## Project Structure
 ```text
-TRAGIC/
+TIGRAG/
 ├── tokenrag/                  # Core package
 │   ├── config.py              # Default hyperparameters and stopwords
 │   ├── nlp_utils.py           # Text processing, tokenization, and Phraser
@@ -46,8 +46,8 @@ TRAGIC/
 
 1. Clone the repository
 ```bash
-git clone [https://github.com/your-username/TRAGIC.git](https://github.com/FedericaParlapiano/patatRAG.git)
-cd TRAGIC
+git clone [https://github.com/your-username/TIGRAG.git](https://github.com/FedericaParlapiano/patatRAG.git)
+cd TIGRAG
 ```
 
 2. Create a virtual environment (optional but recommended):
@@ -84,8 +84,8 @@ python 02_run_evaluation.py \
 # Citation
 If you use this code in your research, please cite our paper:
 ```bib
-@article{tragic2024,
-  title={TRAGIC: Token-based Retrieval-Augmented Generation via Interconnected Chunks},
+@article{TIGRAG2024,
+  title={TIGRAG: Token-based Retrieval-Augmented Generation via Interconnected Chunks},
   author={Gianluca Bonifazi, Christopher Buratta, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
   journal={Under Review},
   year={2026}
