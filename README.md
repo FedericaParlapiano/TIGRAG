@@ -88,7 +88,7 @@ python 02_run_evaluation.py \
 # Citation
 If you use this code in your research, please cite our paper:
 ```bib
-@article{TIGRAG2024,
+@article{TIGRAG2026,
   title={TIGRAG: Token-based Retrieval-Augmented Generation via Interconnected Chunks},
   author={Gianluca Bonifazi, Christopher Buratti, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
   journal={Under Review},
